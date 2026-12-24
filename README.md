@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ WattsCastByCrystelle
+#  WattsCastByCrystelle
 
 **Forecast building and household demand and find peak-load periods**
 
@@ -31,7 +31,7 @@ flowchart LR
 **More Charts** adds pie, scatter, histogram, area, waterfall, funnel, radar, treemap and map views.
 The map needs optional `lat` and `lon` columns (sample locations are made up).
 
-## 🚀 Run it (Windows Command Prompt, in this folder)
+##  Run it (Windows Command Prompt, in this folder)
 ```bat
 py -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
@@ -40,13 +40,13 @@ py -m venv .venv
 Mac or Linux: use `python3` and `.venv/bin/python`.
 Open http://127.0.0.1:5002 and import `sample_energy.csv`. Charts need internet.
 
-## 📁 Files
+##  Files
 `app.py` (pages and charts), `model.py` (forecast and analysis), `data.py` (sample data).
 
 **CSV columns:** `timestamp, site, hvac_kw, lighting_kw, equipment_kw, ev_kw` (`site` is optional).
 Each site needs at least 14 days of hourly rows with no gaps. Limit: 3 MB, 10 sites.
 
-## 🔍 How it works
+## How it works
 - A random forest uses hour, weekday, and demand a day and a week earlier.
 - The last 24 hours are held back to measure forecast error.
 - The peak window is the 3 highest consecutive hours of the next 24.
@@ -56,7 +56,8 @@ Each site needs at least 14 days of hourly rows with no gaps. Limit: 3 MB, 10 si
 
 ```
 On the upload page instead, add everything except `.venv` and `__pycache__`.
+```
 
-## 📜 License and limits
+## License and limits
 [MIT](LICENSE). Flask, pandas, NumPy and scikit-learn are BSD-style; Plotly.js is MIT; Inter uses the SIL OFL.
 Sample data is synthetic. This is a local learning project with no login.
