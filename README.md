@@ -54,15 +54,6 @@ Each site needs at least 14 days of hourly rows with no gaps. Limit: 3 MB, 10 si
 - The advisory assumes 15% of HVAC and 50% of EV load move out of the window, and does not model where they land.
 - Analysis text follows fixed rules (not AI), with up to 576 combinations.
 
-## 🐙 GitHub
-Create an empty repository named `wattscast`, then:
-```bash
-git init
-git add .
-git commit -m "Add WattsCastByCrystelle"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/wattscast.git
-git push -u origin main
 ```
 On the upload page instead, add everything except `.venv` and `__pycache__`.
 
